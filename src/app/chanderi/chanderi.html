@@ -1,0 +1,13 @@
+<div class="card-container">
+  <div class="card" *ngFor="let saree of sarees">
+    <img [src]="saree.image" alt="{{saree.name}}">
+    <div class="card-body">
+      <h3>{{ saree.name }}</h3>
+      <p>{{ saree.description }}</p>
+      <h4>₹{{ saree.price }}</h4>
+      <button class="btn">Buy Now</button>
+    </div>
+  </div>
+</div>
+
+

@@ -1,0 +1,24 @@
+.navbar {
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: #ffc107 !important;
+    /* Bootstrap warning yellow */
+    border-bottom: 2px solid #ffc107;
+}
